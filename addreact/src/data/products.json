@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "History Book",
+    "price": 499
+  },
+  {
+    "id": 2,
+    "name": "Psychology Book",
+    "price": 599
+  },
+  {
+    "id": 3,
+    "name": "Science Book",
+    "price": 699
+  }
+]
